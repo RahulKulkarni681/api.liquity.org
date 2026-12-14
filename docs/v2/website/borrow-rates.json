@@ -1,0 +1,17 @@
+[
+  {
+    "collateral": "WETH",
+    "defi_avg_borrow_rate": 0.043904200749630196,
+    "liquity_avg_borrow_rate": 0.040941290359432524
+  },
+  {
+    "collateral": "wstETH",
+    "defi_avg_borrow_rate": 0.04333195855172899,
+    "liquity_avg_borrow_rate": 0.0607838950326262
+  },
+  {
+    "collateral": "rETH",
+    "defi_avg_borrow_rate": 0.04576022002803012,
+    "liquity_avg_borrow_rate": 0.05204091522863608
+  }
+]
